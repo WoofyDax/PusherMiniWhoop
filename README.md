@@ -50,3 +50,7 @@ Then make a short, low hover in a clear space before flying normally.
 ## More photos
 
 [Full photo of the finished build](images/drone-full.jpg)
+
+## License
+
+[MIT](LICENSE)
